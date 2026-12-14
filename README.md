@@ -2,8 +2,7 @@
 
 I'm a computer engineering student at Kasetsart University 🇹🇭, and I love figuring out how data moves and how machines learn. I'm into data pipelines, reinforcement learning, web apps and tinkering with Raspberry Pi gadgets.
 
-- 🔭 Lately I've been into **data engineering** and **ML/AI**
-- 🎯 Looking for a **Data Engineer / ML Engineer internship** for **Apr – Jun 2027**
+- 🔭 Lately I've been into **data engineering** , **ML/AI** , and few interesting in **software dev**
 - 📌 Check out my pinned repos below 👇
 
 ---
@@ -17,7 +16,5 @@ I'm a computer engineering student at Kasetsart University 🇹🇭, and I love 
 **Hardware:** Raspberry Pi · LoRa · GPS 
 
 ---
-
-### 📫 Say hi
 
 📧 jirattakan48@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/jirattakan-junhor/)
